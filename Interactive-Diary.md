@@ -1,3 +1,7 @@
+# Contribution
+How to contribute to this project
+
+# Developer diary
 Developer is my series of note as I am writing this app from scratch. Here is link to all the stories in this series:
 
 * [Day 1 - why I write this app](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-919750d7512f)
