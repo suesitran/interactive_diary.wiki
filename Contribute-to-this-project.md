@@ -18,7 +18,7 @@ You will need to setup your own Firebase project, retrieve your own firebase_opt
 - Follow on-screen instruction to create new Flutter app for your project
 - Skip step 3 from the on-screen instruction, as it's already included in my source code.
 
-#### Note: 
+**NOTE:**
 If there’s issue running any commands during Firebase CLI setup, try to logout to your firebase, then login again.
 
 To logout, use command `firebase logout`
