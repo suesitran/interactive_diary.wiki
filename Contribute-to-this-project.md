@@ -45,7 +45,7 @@ You need to create your own Google Map API for this project. If you have complet
 
 NOTE: If you choose to restrict your API key, each key will be used for 1 platform (Android or iOS), which means you will need to create 2 keys, 1 for each platform, and restrict them using the steps below
 
-### Restrict API Key
+### Restrict API Key (Optional)
 **Steps to restrict API key for Android App only**
 - in your list of API keys, click the 3 vertical dots next to SHOW KEY in your key's row, then select Edit API Key
 - Change the name of your API key to a more meaningful name, eg: Android Map API Key
