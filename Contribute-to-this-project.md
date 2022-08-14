@@ -25,6 +25,9 @@ To logout, use command `firebase logout`
 
 And to login again, use command `firebase login`, then follow instructions on the web
 
+### Add Firebase setup to the app
+After generating firebase_option.dart, copy that file to folder lib/  
+
 # Google Map API setup
 You need to create your own Google Map API for this project. If you have completed Firebase App setup above, chances are that you already have your Map SDK enabled.
 
@@ -70,3 +73,20 @@ Restrict APIs (optional)
 Restrict APIs (optional)
 - Under API restrictions, select Restrict key
 - open Select APIs dropdown menu, and select Maps SDK for iOS
+
+### Add Map API key to the app
+After creating Map API keys, add Map API key to the app by following steps below,
+
+**For Android app**
+Create file googlemap.properties in folder android/, with content
+
+MAP_API_KEY=<Android Map API key>
+
+Use your Map API key here
+
+**For iOS app **
+Create file GoogleMap.xcconfig in file ios/Flutter/, and add this content
+
+MAP_API_KEY=<iOS Map API key>
+
+Use your Map API key here
