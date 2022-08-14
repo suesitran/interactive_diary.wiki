@@ -80,13 +80,13 @@ After creating Map API keys, add Map API key to the app by following steps below
 **For Android app**
 Create file googlemap.properties in folder android/, with content
 
-MAP_API_KEY=<Android Map API key>
+MAP_API_KEY=*Android Map API key*
 
 Use your Map API key here
 
 **For iOS app **
 Create file GoogleMap.xcconfig in file ios/Flutter/, and add this content
 
-MAP_API_KEY=<iOS Map API key>
+MAP_API_KEY=*iOS Map API key*
 
 Use your Map API key here
