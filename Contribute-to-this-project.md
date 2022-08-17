@@ -90,3 +90,10 @@ Create file AppConfig.xcconfig in file ios/Flutter/, and add this content
 MAP_API_KEY=*iOS Map API key*
 
 Use your Map API key here
+
+# Build the app
+Apart from above configs for Firebase and Map, the app also depends on other dependencies that you need to run build_runner to generate them.
+
+There are scripts available under scripts, use them to generate dependencies needed.
+* generate_dependencies.sh: to generate dependencies needed to run the app
+* check_code_coverage.sh: check code coverage locally using lcov. To use this script, you need to install lcov to your local machine.
