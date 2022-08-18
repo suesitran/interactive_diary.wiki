@@ -26,9 +26,9 @@ To logout, use command `firebase logout`
 And to login again, use command `firebase login`, then follow instructions on the web
 
 ### Add Firebase setup to the app
-* After generating firebase_option.dart, copy that file to folder lib/
-* You will need to download google-services.json from the Firebase Android app, and put it in android/google-services.json
-* You also need to download file GoogleService-Info.plist and put it in ios/Runner/GoogleService-Info.plist
+* After generating `firebase_option.dart`, copy that file to `lib/firebase_option.dart`
+* You will need to download `google-services.json` from the Firebase Android app, and put it in `android/google-services.json`
+* You also need to download file `GoogleService-Info.plist` and put it in `ios/Runner/GoogleService-Info.plist`
 
 # Google Map API setup
 You need to create your own Google Map API for this project. If you have completed Firebase App setup above, chances are that you already have your Map SDK enabled.
