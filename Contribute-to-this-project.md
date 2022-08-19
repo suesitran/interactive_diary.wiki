@@ -3,7 +3,7 @@ Thank you for your contribution, it means greatly to me.
 In order to contribute to this project, you can fork out this project and follow the setup below to have your own Firebase and Google Map API setup.
 
 # Firebase setup
-You will need to setup your own Firebase project, retrieve your own firebase_options.dart file in order to run this project
+You will need to setup your own Firebase project, retrieve your own `firebase_options.dart` file in order to run this project
 
 ### Steps to setup Firebase project
 - open link https://console.firebase.google.com/
