@@ -7,3 +7,5 @@ Developer is my series of note as I am writing this app from scratch. Here is li
 * [Day 5: GitHub Action — With a dream to run Codecov](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-5-9a0acd622eb1)
 * [Day 6 — Map and Geofencing](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-6-cf98a35f6d60)
 * [Day 7 - Playing with location](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-7-60d6e7ac85b4)
+* [Day 8 - Put on different hats](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-8-2f679e90cbcf)
+* [Day 9 - A meeting of different roles ](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-9-4c00722239ba)
