@@ -86,7 +86,8 @@ MAP_API_KEY=*Android Map API key*
 
 Use your Map API key here
 
-**For iOS app **
+**For iOS app**
+
 Create file AppConfig.xcconfig in file ios/Flutter/, and add this content
 
 MAP_API_KEY=*iOS Map API key*
