@@ -97,7 +97,7 @@ Use your Map API key here
 ### Other setup
 For iOS, there’s still another key need to be added to AppConfig.xcconfig
 
-REVERSED_CLIENT_ID=*REVERSED_CLIENT_ID from GoogleService-Info.plist*
+REVERSED_CLIENT_ID=*REVERSED_CLIENT_ID* from GoogleService-Info.plist
 
 # Build the app
 Apart from above configs for Firebase and Map, the app also depends on other dependencies that you need to run build_runner to generate them.
