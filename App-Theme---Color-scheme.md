@@ -11,3 +11,7 @@ Suggestion 2:
 Suggestion 3:
 
 <img src="https://user-images.githubusercontent.com/17781268/186845050-a1fbac58-3667-4bbd-b11d-d119b03896ec.png" alt="drawing" width="400"/>
+
+### Conclusion:
+
+Option 1 is easiest implementation right now, by using seed color as #779ecb.
