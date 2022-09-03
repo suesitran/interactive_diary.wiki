@@ -1,3 +1,5 @@
 Project documents
 
-- [App Theme](https://github.com/suesitran/interactive_diary/wiki/App-Theme)
+- [App Theme - Colors](https://github.com/suesitran/interactive_diary/wiki/App-Theme)
+- Text style
+- Naming conventions
