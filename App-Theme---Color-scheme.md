@@ -15,3 +15,5 @@ Suggestion 3:
 ### Conclusion:
 
 Option 1 is easiest implementation right now, by using seed color as #779ecb.
+
+Colour swatch: http://mcg.mbitson.com/#!?mcgpalette0=%23779ecb
