@@ -10,3 +10,4 @@ Developer is my series of note as I am writing this app from scratch. Here is li
 * [Day 8: Put on different hats](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-8-2f679e90cbcf)
 * [Day 9: A meeting of different roles ](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-9-4c00722239ba)
 * [Day 10: Switch roles as needed](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-10-ab5d139bd2ce)
+* [Day 11: Have fun with Animations](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-11-4f582df34514)
