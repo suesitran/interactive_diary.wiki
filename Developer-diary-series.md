@@ -11,3 +11,5 @@ Developer is my series of note as I am writing this app from scratch. Here is li
 * [Day 9: A meeting of different roles ](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-9-4c00722239ba)
 * [Day 10: Switch roles as needed](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-10-ab5d139bd2ce)
 * [Day 11: Have fun with Animations](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-11-4f582df34514)
+* [Day 12: Play with BLoC](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-12-3d3004942887)
+* [Day 13: Create connectivity service](https://medium.com/@suesitran/flutter-interactive-diary-a-developer-diary-13-55ada008eb2)
