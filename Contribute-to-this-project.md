@@ -108,6 +108,8 @@ REVERSED_CLIENT_ID=*REVERSED_CLIENT_ID* from GoogleService-Info.plist
 # Build the app
 Apart from above configs for Firebase and Map, the app also depends on other dependencies that you need to run build_runner to generate them.
 
-There are scripts available under scripts, use them to generate dependencies needed.
-* generate_dependencies.sh: to generate dependencies needed to run the app
-* check_code_coverage.sh: check code coverage locally using lcov. To use this script, you need to install lcov to your local machine.
+Run following command from project root directory to generate dependencies needed to run the app
+* `sh scripts/generate_dependencies.sh`
+
+and below script is to check code coverage locally using lcov. To use this script, you need to install lcov to your local machine.
+* `sh check_code_coverage.sh`
