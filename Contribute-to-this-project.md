@@ -5,6 +5,21 @@ In order to contribute to this project, you can fork out this project and follow
 # Firebase setup
 You will need to setup your own Firebase project, retrieve your own `firebase_options.dart` file in order to run this project
 
+Note: In order to create Firebase project for development profile, you will need to make changes to App ID (for Android), and Bundle ID (for iOS) before following below steps. 
+
+### Update App IDs
+For Android:
+- Open android/app/build.gradle
+- under buildTypes.debug, comment out the line `applicationIdSuffix '.dev'`
+
+For iOS:
+- open ios/Runner.xcodeproj/project.pbxproj
+- search for line `PRODUCT_BUNDLE_IDENTIFIER = com.nartus.interactiveDiary.dev;`
+- change bundle ID in that line to be `com.nartus.interactiveDiary`
+
+IMPORTANT: Do not commit this changes.
+
+
 ### Steps to setup Firebase project
 - open link https://console.firebase.google.com/
 - Click on Add project to create new project
